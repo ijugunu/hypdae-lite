@@ -1,0 +1,24 @@
+# Large / local files
+notebooks/data/
+notebooks/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+data/
+checkpoints/
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
