@@ -91,7 +91,7 @@ Radius targets such as `[6.2, 4.0, 2.0, 0.5]` go from fine-grained identity to a
 | Shubham Tripathi | 2447045 |
 | Satyam Bhardwaj | 2447052 |
 
-Supervisor: Prof. M P Singh, Department of CSE, NIT Patna.
+Supervisor: Prof. M P Singh, Department of CSE, NIT Patna, India.
 
 ## Acknowledgements
 
